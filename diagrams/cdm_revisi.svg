@@ -1,0 +1,334 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 710" width="1140" height="710">
+
+    <defs>
+      <style>
+        .tbl-title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #ffffff; }
+        .tbl-col { font-family: 'Consolas', 'Segoe UI', monospace; font-size: 10.5px; fill: #1f2937; }
+        .tbl-type { font-family: 'Consolas', 'Segoe UI', monospace; font-size: 10px; fill: #6b7280; }
+        .tbl-key { font-family: 'Segoe UI', Arial, sans-serif; font-size: 9.5px; font-weight: 700; fill: #b45309; }
+        .rel-lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10px; font-weight: 600; fill: #374151; }
+        .rel-bg { fill: #ffffff; opacity: 0.92; }
+        .conn { fill: none; stroke: #4b5563; stroke-width: 1.5; stroke-linejoin: round; }
+        .conn-emph { fill: none; stroke: #d97706; stroke-width: 1.8; stroke-linejoin: round; }
+      </style>
+    </defs>
+    
+<rect x="0" y="0" width="1140" height="710" fill="#ffffff"/>
+<path d="M 270 110 L 420 110" class="conn"/>
+<line x1="276" y1="104" x2="276" y2="116" class="conn"/>
+<line x1="282" y1="104" x2="282" y2="116" class="conn"/>
+<line x1="409" y1="110" x2="420" y2="116" class="conn"/>
+<line x1="409" y1="110" x2="420" y2="104" class="conn"/>
+<line x1="409" y1="110" x2="420" y2="110" class="conn"/>
+<circle cx="404" cy="110" r="3.6" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+<rect x="299.0" y="87" width="92.0" height="17" rx="4" class="rel-bg" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="345" y="99" text-anchor="middle" class="rel-lbl">memesan (1:N)</text>
+<path d="M 670 110 L 845 110" class="conn"/>
+<line x1="681" y1="110" x2="670" y2="104" class="conn"/>
+<line x1="681" y1="110" x2="670" y2="116" class="conn"/>
+<line x1="681" y1="110" x2="670" y2="110" class="conn"/>
+<circle cx="686" cy="110" r="3.6" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+<line x1="834" y1="110" x2="845" y2="116" class="conn"/>
+<line x1="834" y1="110" x2="845" y2="104" class="conn"/>
+<line x1="834" y1="110" x2="845" y2="110" class="conn"/>
+<circle cx="829" cy="110" r="3.6" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+<rect x="696.0" y="87" width="122.0" height="17" rx="4" class="rel-bg" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="757" y="99" text-anchor="middle" class="rel-lbl">memakai aset (M:N)</text>
+<path d="M 270 365 L 345 365 L 345 170 L 420 170" class="conn-emph"/>
+<line x1="281" y1="365" x2="270" y2="359" class="conn"/>
+<line x1="281" y1="365" x2="270" y2="371" class="conn"/>
+<line x1="281" y1="365" x2="270" y2="365" class="conn"/>
+<line x1="282" y1="359" x2="282" y2="371" class="conn"/>
+<line x1="409" y1="170" x2="420" y2="176" class="conn"/>
+<line x1="409" y1="170" x2="420" y2="164" class="conn"/>
+<line x1="409" y1="170" x2="420" y2="170" class="conn"/>
+<line x1="408" y1="176" x2="408" y2="164" class="conn"/>
+<rect x="248.0" y="246" width="194.0" height="17" rx="4" class="rel-bg" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="345" y="258" text-anchor="middle" class="rel-lbl">terlibat tim penuh (M:N wajib)</text>
+<path d="M 35 395 L 12 395 L 12 455 L 35 455" class="conn"/>
+<line x1="29" y1="401" x2="29" y2="389" class="conn"/>
+<circle cx="19" cy="395" r="3.6" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+<line x1="24" y1="455" x2="35" y2="461" class="conn"/>
+<line x1="24" y1="455" x2="35" y2="449" class="conn"/>
+<line x1="24" y1="455" x2="35" y2="455" class="conn"/>
+<circle cx="19" cy="455" r="3.6" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+<rect x="6.0" y="496" width="164.0" height="17" rx="4" class="rel-bg" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="88" y="508" text-anchor="middle" class="rel-lbl">membimbing (rekursif 1:N)</text>
+<path d="M 270 405 L 420 405" class="conn"/>
+<line x1="276" y1="399" x2="276" y2="411" class="conn"/>
+<circle cx="286" cy="405" r="3.6" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+<line x1="409" y1="405" x2="420" y2="411" class="conn"/>
+<line x1="409" y1="405" x2="420" y2="399" class="conn"/>
+<line x1="409" y1="405" x2="420" y2="405" class="conn"/>
+<circle cx="404" cy="405" r="3.6" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+<rect x="278.0" y="415" width="134.0" height="17" rx="4" class="rel-bg" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="345" y="427" text-anchor="middle" class="rel-lbl">menggunakan PC (1:N)</text>
+<path d="M 845 585 L 670 585" class="conn"/>
+<line x1="839" y1="591" x2="839" y2="579" class="conn"/>
+<line x1="833" y1="591" x2="833" y2="579" class="conn"/>
+<line x1="681" y1="585" x2="670" y2="579" class="conn"/>
+<line x1="681" y1="585" x2="670" y2="591" class="conn"/>
+<line x1="681" y1="585" x2="670" y2="585" class="conn"/>
+<circle cx="686" cy="585" r="3.6" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+<rect x="693.0" y="562" width="128.0" height="17" rx="4" class="rel-bg" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="757" y="574" text-anchor="middle" class="rel-lbl">dilanggan via (1:N)</text>
+<path d="M 670 360 L 845 360" class="conn"/>
+<line x1="676" y1="354" x2="676" y2="366" class="conn"/>
+<line x1="682" y1="354" x2="682" y2="366" class="conn"/>
+<line x1="834" y1="360" x2="845" y2="366" class="conn"/>
+<line x1="834" y1="360" x2="845" y2="354" class="conn"/>
+<line x1="834" y1="360" x2="845" y2="360" class="conn"/>
+<circle cx="829" cy="360" r="3.6" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+<rect x="705.0" y="337" width="104.0" height="17" rx="4" class="rel-bg" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="757" y="349" text-anchor="middle" class="rel-lbl">node sesi (1:N)</text>
+<path d="M 670 540 L 757 540 L 757 385 L 845 385" class="conn"/>
+<line x1="676" y1="534" x2="676" y2="546" class="conn"/>
+<line x1="682" y1="534" x2="682" y2="546" class="conn"/>
+<line x1="834" y1="385" x2="845" y2="391" class="conn"/>
+<line x1="834" y1="385" x2="845" y2="379" class="conn"/>
+<line x1="834" y1="385" x2="845" y2="385" class="conn"/>
+<circle cx="829" cy="385" r="3.6" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+<rect x="699.0" y="456" width="116.0" height="17" rx="4" class="rel-bg" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="757" y="468" text-anchor="middle" class="rel-lbl">pakai kursi (M:N)</text>
+<path d="M 670 185 L 757 185 L 757 335 L 845 335" class="conn"/>
+<line x1="676" y1="179" x2="676" y2="191" class="conn"/>
+<line x1="682" y1="179" x2="682" y2="191" class="conn"/>
+<line x1="834" y1="335" x2="845" y2="341" class="conn"/>
+<line x1="834" y1="335" x2="845" y2="329" class="conn"/>
+<line x1="834" y1="335" x2="845" y2="335" class="conn"/>
+<circle cx="829" cy="335" r="3.6" fill="#ffffff" stroke="#4b5563" stroke-width="1.5"/>
+<rect x="699.0" y="231" width="116.0" height="17" rx="4" class="rel-bg" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="757" y="243" text-anchor="middle" class="rel-lbl">sesi proyek (1:N)</text>
+<g>
+<rect x="35" y="35" width="235" height="176" rx="6" ry="6" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6"/>
+<path d="M 35 61 L 35 41 Q 35 35 41 35 L 264 35 Q 270 35 270 41 L 270 61 Z" fill="#7c3aed"/>
+<text x="152.5" y="52" text-anchor="middle" class="tbl-title">CLIENT</text>
+<line x1="35" y1="61" x2="270" y2="61" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="43" y="74" class="tbl-col" font-weight="700">client_id</text>
+<text x="178.35" y="74" class="tbl-type">int</text>
+<text x="262" y="74" text-anchor="end" class="tbl-key">PK</text>
+<rect x="36" y="79" width="233" height="18" fill="#f9fafb"/>
+<line x1="35" y1="79" x2="270" y2="79" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="43" y="92" class="tbl-col" >client_name</text>
+<text x="178.35" y="92" class="tbl-type">string</text>
+<line x1="35" y1="97" x2="270" y2="97" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="43" y="110" class="tbl-col" >industry</text>
+<text x="178.35" y="110" class="tbl-type">string</text>
+<rect x="36" y="115" width="233" height="18" fill="#f9fafb"/>
+<line x1="35" y1="115" x2="270" y2="115" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="43" y="128" class="tbl-col" >client_tier</text>
+<text x="178.35" y="128" class="tbl-type">string</text>
+<line x1="35" y1="133" x2="270" y2="133" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="43" y="146" class="tbl-col" >country</text>
+<text x="178.35" y="146" class="tbl-type">string</text>
+<rect x="36" y="151" width="233" height="18" fill="#f9fafb"/>
+<line x1="35" y1="151" x2="270" y2="151" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="43" y="164" class="tbl-col" >city</text>
+<text x="178.35" y="164" class="tbl-type">string</text>
+<line x1="35" y1="169" x2="270" y2="169" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="43" y="182" class="tbl-col" >email</text>
+<text x="178.35" y="182" class="tbl-type">string</text>
+<rect x="36" y="187" width="233" height="18" fill="#f9fafb"/>
+<line x1="35" y1="187" x2="270" y2="187" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="43" y="200" class="tbl-col" >onboard_date</text>
+<text x="178.35" y="200" class="tbl-type">date</text>
+</g>
+<g>
+<rect x="420" y="35" width="250" height="176" rx="6" ry="6" fill="#ffffff" stroke="#0d9488" stroke-width="1.6"/>
+<path d="M 420 61 L 420 41 Q 420 35 426 35 L 664 35 Q 670 35 670 41 L 670 61 Z" fill="#0d9488"/>
+<text x="545.0" y="52" text-anchor="middle" class="tbl-title">CLIENT_PROJECT</text>
+<line x1="420" y1="61" x2="670" y2="61" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="428" y="74" class="tbl-col" font-weight="700">project_id</text>
+<text x="572.5" y="74" class="tbl-type">int</text>
+<text x="662" y="74" text-anchor="end" class="tbl-key">PK</text>
+<rect x="421" y="79" width="248" height="18" fill="#f9fafb"/>
+<line x1="420" y1="79" x2="670" y2="79" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="428" y="92" class="tbl-col" >project_code</text>
+<text x="572.5" y="92" class="tbl-type">string</text>
+<line x1="420" y1="97" x2="670" y2="97" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="428" y="110" class="tbl-col" >project_name</text>
+<text x="572.5" y="110" class="tbl-type">string</text>
+<rect x="421" y="115" width="248" height="18" fill="#f9fafb"/>
+<line x1="420" y1="115" x2="670" y2="115" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="428" y="128" class="tbl-col" >project_type</text>
+<text x="572.5" y="128" class="tbl-type">string</text>
+<line x1="420" y1="133" x2="670" y2="133" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="428" y="146" class="tbl-col" >start_date</text>
+<text x="572.5" y="146" class="tbl-type">date</text>
+<rect x="421" y="151" width="248" height="18" fill="#f9fafb"/>
+<line x1="420" y1="151" x2="670" y2="151" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="428" y="164" class="tbl-col" >deadline_date</text>
+<text x="572.5" y="164" class="tbl-type">date</text>
+<line x1="420" y1="169" x2="670" y2="169" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="428" y="182" class="tbl-col" >budget_usd</text>
+<text x="572.5" y="182" class="tbl-type">decimal</text>
+<rect x="421" y="187" width="248" height="18" fill="#f9fafb"/>
+<line x1="420" y1="187" x2="670" y2="187" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="428" y="200" class="tbl-col" >project_status</text>
+<text x="572.5" y="200" class="tbl-type">string</text>
+</g>
+<g>
+<rect x="845" y="35" width="255" height="158" rx="6" ry="6" fill="#ffffff" stroke="#dc2626" stroke-width="1.6"/>
+<path d="M 845 61 L 845 41 Q 845 35 851 35 L 1094 35 Q 1100 35 1100 41 L 1100 61 Z" fill="#dc2626"/>
+<text x="972.5" y="52" text-anchor="middle" class="tbl-title">DIGITAL_ASSET_PACK</text>
+<line x1="845" y1="61" x2="1100" y2="61" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="853" y="74" class="tbl-col" font-weight="700">pack_id</text>
+<text x="1000.55" y="74" class="tbl-type">int</text>
+<text x="1092" y="74" text-anchor="end" class="tbl-key">PK</text>
+<rect x="846" y="79" width="253" height="18" fill="#f9fafb"/>
+<line x1="845" y1="79" x2="1100" y2="79" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="853" y="92" class="tbl-col" >pack_code</text>
+<text x="1000.55" y="92" class="tbl-type">string</text>
+<line x1="845" y1="97" x2="1100" y2="97" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="853" y="110" class="tbl-col" >pack_name</text>
+<text x="1000.55" y="110" class="tbl-type">string</text>
+<rect x="846" y="115" width="253" height="18" fill="#f9fafb"/>
+<line x1="845" y1="115" x2="1100" y2="115" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="853" y="128" class="tbl-col" >asset_type</text>
+<text x="1000.55" y="128" class="tbl-type">string</text>
+<line x1="845" y1="133" x2="1100" y2="133" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="853" y="146" class="tbl-col" >license_scope</text>
+<text x="1000.55" y="146" class="tbl-type">string</text>
+<rect x="846" y="151" width="253" height="18" fill="#f9fafb"/>
+<line x1="845" y1="151" x2="1100" y2="151" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="853" y="164" class="tbl-col" >pack_price_usd</text>
+<text x="1000.55" y="164" class="tbl-type">decimal</text>
+<line x1="845" y1="169" x2="1100" y2="169" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="853" y="182" class="tbl-col" >marketplace</text>
+<text x="1000.55" y="182" class="tbl-type">string</text>
+</g>
+<g>
+<rect x="35" y="330" width="235" height="158" rx="6" ry="6" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+<path d="M 35 356 L 35 336 Q 35 330 41 330 L 264 330 Q 270 330 270 336 L 270 356 Z" fill="#d97706"/>
+<text x="152.5" y="347" text-anchor="middle" class="tbl-title">STUDIO_ARTIST</text>
+<line x1="35" y1="356" x2="270" y2="356" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="43" y="369" class="tbl-col" font-weight="700">artist_id</text>
+<text x="178.35" y="369" class="tbl-type">int</text>
+<text x="262" y="369" text-anchor="end" class="tbl-key">PK</text>
+<rect x="36" y="374" width="233" height="18" fill="#f9fafb"/>
+<line x1="35" y1="374" x2="270" y2="374" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="43" y="387" class="tbl-col" >emp_code</text>
+<text x="178.35" y="387" class="tbl-type">string</text>
+<line x1="35" y1="392" x2="270" y2="392" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="43" y="405" class="tbl-col" >full_name</text>
+<text x="178.35" y="405" class="tbl-type">string</text>
+<rect x="36" y="410" width="233" height="18" fill="#f9fafb"/>
+<line x1="35" y1="410" x2="270" y2="410" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="43" y="423" class="tbl-col" >specialty</text>
+<text x="178.35" y="423" class="tbl-type">string</text>
+<line x1="35" y1="428" x2="270" y2="428" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="43" y="441" class="tbl-col" >seniority</text>
+<text x="178.35" y="441" class="tbl-type">string</text>
+<rect x="36" y="446" width="233" height="18" fill="#f9fafb"/>
+<line x1="35" y1="446" x2="270" y2="446" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="43" y="459" class="tbl-col" >hourly_rate_usd</text>
+<text x="178.35" y="459" class="tbl-type">decimal</text>
+<line x1="35" y1="464" x2="270" y2="464" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="43" y="477" class="tbl-col" >hire_date</text>
+<text x="178.35" y="477" class="tbl-type">date</text>
+</g>
+<g>
+<rect x="420" y="315" width="250" height="158" rx="6" ry="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<path d="M 420 341 L 420 321 Q 420 315 426 315 L 664 315 Q 670 315 670 321 L 670 341 Z" fill="#2563eb"/>
+<text x="545.0" y="332" text-anchor="middle" class="tbl-title">WORKSTATION_NODE</text>
+<line x1="420" y1="341" x2="670" y2="341" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="428" y="354" class="tbl-col" font-weight="700">node_id</text>
+<text x="572.5" y="354" class="tbl-type">int</text>
+<text x="662" y="354" text-anchor="end" class="tbl-key">PK</text>
+<rect x="421" y="359" width="248" height="18" fill="#f9fafb"/>
+<line x1="420" y1="359" x2="670" y2="359" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="428" y="372" class="tbl-col" >node_code</text>
+<text x="572.5" y="372" class="tbl-type">string</text>
+<line x1="420" y1="377" x2="670" y2="377" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="428" y="390" class="tbl-col" >node_role</text>
+<text x="572.5" y="390" class="tbl-type">string</text>
+<rect x="421" y="395" width="248" height="18" fill="#f9fafb"/>
+<line x1="420" y1="395" x2="670" y2="395" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="428" y="408" class="tbl-col" >gpu_spec</text>
+<text x="572.5" y="408" class="tbl-type">string</text>
+<line x1="420" y1="413" x2="670" y2="413" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="428" y="426" class="tbl-col" >vram_gb</text>
+<text x="572.5" y="426" class="tbl-type">int</text>
+<rect x="421" y="431" width="248" height="18" fill="#f9fafb"/>
+<line x1="420" y1="431" x2="670" y2="431" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="428" y="444" class="tbl-col" >os_name</text>
+<text x="572.5" y="444" class="tbl-type">string</text>
+<line x1="420" y1="449" x2="670" y2="449" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="428" y="462" class="tbl-col" >node_status</text>
+<text x="572.5" y="462" class="tbl-type">string</text>
+</g>
+<g>
+<rect x="420" y="515" width="250" height="158" rx="6" ry="6" fill="#ffffff" stroke="#9333ea" stroke-width="1.6"/>
+<path d="M 420 541 L 420 521 Q 420 515 426 515 L 664 515 Q 670 515 670 521 L 670 541 Z" fill="#9333ea"/>
+<text x="545.0" y="532" text-anchor="middle" class="tbl-title">LICENSE_SUBSCRIPTION</text>
+<line x1="420" y1="541" x2="670" y2="541" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="428" y="554" class="tbl-col" font-weight="700">sub_id</text>
+<text x="572.5" y="554" class="tbl-type">int</text>
+<text x="662" y="554" text-anchor="end" class="tbl-key">PK</text>
+<rect x="421" y="559" width="248" height="18" fill="#f9fafb"/>
+<line x1="420" y1="559" x2="670" y2="559" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="428" y="572" class="tbl-col" >pool_code</text>
+<text x="572.5" y="572" class="tbl-type">string</text>
+<line x1="420" y1="577" x2="670" y2="577" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="428" y="590" class="tbl-col" >purchased_seats</text>
+<text x="572.5" y="590" class="tbl-type">int</text>
+<rect x="421" y="595" width="248" height="18" fill="#f9fafb"/>
+<line x1="420" y1="595" x2="670" y2="595" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="428" y="608" class="tbl-col" >start_date</text>
+<text x="572.5" y="608" class="tbl-type">date</text>
+<line x1="420" y1="613" x2="670" y2="613" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="428" y="626" class="tbl-col" >renewal_date</text>
+<text x="572.5" y="626" class="tbl-type">date</text>
+<rect x="421" y="631" width="248" height="18" fill="#f9fafb"/>
+<line x1="420" y1="631" x2="670" y2="631" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="428" y="644" class="tbl-col" >actual_cost_usd</text>
+<text x="572.5" y="644" class="tbl-type">decimal</text>
+<line x1="420" y1="649" x2="670" y2="649" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="428" y="662" class="tbl-col" >sub_status</text>
+<text x="572.5" y="662" class="tbl-type">string</text>
+</g>
+<g>
+<rect x="845" y="505" width="255" height="176" rx="6" ry="6" fill="#ffffff" stroke="#16a34a" stroke-width="1.6"/>
+<path d="M 845 531 L 845 511 Q 845 505 851 505 L 1094 505 Q 1100 505 1100 511 L 1100 531 Z" fill="#16a34a"/>
+<text x="972.5" y="522" text-anchor="middle" class="tbl-title">COMMERCIAL_TOOL</text>
+<line x1="845" y1="531" x2="1100" y2="531" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="853" y="544" class="tbl-col" font-weight="700">tool_id</text>
+<text x="1000.55" y="544" class="tbl-type">int</text>
+<text x="1092" y="544" text-anchor="end" class="tbl-key">PK</text>
+<rect x="846" y="549" width="253" height="18" fill="#f9fafb"/>
+<line x1="845" y1="549" x2="1100" y2="549" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="853" y="562" class="tbl-col" >tool_code</text>
+<text x="1000.55" y="562" class="tbl-type">string</text>
+<line x1="845" y1="567" x2="1100" y2="567" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="853" y="580" class="tbl-col" >tool_name</text>
+<text x="1000.55" y="580" class="tbl-type">string</text>
+<rect x="846" y="585" width="253" height="18" fill="#f9fafb"/>
+<line x1="845" y1="585" x2="1100" y2="585" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="853" y="598" class="tbl-col" >vendor_name</text>
+<text x="1000.55" y="598" class="tbl-type">string</text>
+<line x1="845" y1="603" x2="1100" y2="603" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="853" y="616" class="tbl-col" >tool_category</text>
+<text x="1000.55" y="616" class="tbl-type">string</text>
+<rect x="846" y="621" width="253" height="18" fill="#f9fafb"/>
+<line x1="845" y1="621" x2="1100" y2="621" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="853" y="634" class="tbl-col" >billing_cycle</text>
+<text x="1000.55" y="634" class="tbl-type">string</text>
+<line x1="845" y1="639" x2="1100" y2="639" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="853" y="652" class="tbl-col" >standard_seat_usd</text>
+<text x="1000.55" y="652" class="tbl-type">decimal</text>
+<rect x="846" y="657" width="253" height="18" fill="#f9fafb"/>
+<line x1="845" y1="657" x2="1100" y2="657" stroke="#e5e7eb" stroke-width="0.8"/>
+<text x="853" y="670" class="tbl-col" >is_gpu_accelerated</text>
+<text x="1000.55" y="670" class="tbl-type">boolean</text>
+</g>
+
+    <g>
+      <rect x="845" y="315" width="255" height="92" rx="6" ry="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.6" stroke-dasharray="5,3"/>
+      <rect x="845" y="315" width="255" height="24" rx="6" ry="6" fill="#f59e0b"/>
+      <text x="972.5" y="331" text-anchor="middle" class="tbl-title">RENDER_TOOL_SESSION (M:N)</text>
+      <text x="855" y="358" class="tbl-col">checkout_at, checkin_at</text>
+      <text x="855" y="376" class="tbl-col">seats_used, render_hours</text>
+      <text x="855" y="394" class="tbl-col">session_status</text>
+    </g>
+    
+</svg>
